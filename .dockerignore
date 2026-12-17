@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!reconcile.py
+!examples/
+!examples/ledger.csv
+!examples/statement.csv

@@ -1,0 +1,5 @@
+execution,reference,ticker,direction,units,value,commission
+S-1,DEMO-100,DEMO-A,B,4,48.00,0.40
+S-2,DEMO-100,DEMO-A,B,6,72.00,0.60
+S-2,DEMO-100,DEMO-A,B,6,72.00,0.60
+S-3,DEMO-200,DEMO-B,S,5,75.00,0.00

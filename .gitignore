@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+*.csv
+!examples/ledger.csv
+!examples/statement.csv
+local-data/
