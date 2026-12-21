@@ -16,3 +16,7 @@ For your own local inputs, run `python reconcile.py ledger.csv statement.csv`. T
 ## Next development milestone
 
 Review trades whose exports lack a shared order reference. Add candidate matching and an explicit review step for ambiguous matches.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
